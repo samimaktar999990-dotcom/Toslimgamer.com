@@ -1,0 +1,6 @@
+{
+  "name": "Color Sort Mania",
+  "description": "Premium mobile color-sorting casual puzzle game with 4 game modes, skins, solvable levels, and responsive portrait gameplay.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
